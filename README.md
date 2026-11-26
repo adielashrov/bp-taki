@@ -8,7 +8,7 @@ For an introduction to the paradigm, see Harel, Marron, and Weiss,
 
 This repository accompanies the paper *“From Domain Knowledge to Composable
 Reactive Code: LLM-Assisted Development with Scenario-Based Programming”*,
-currently under review for ICECCS 2026. The paper and its supplementary
+accepted to MODELSWARD 2027. The paper and its supplementary
 material are available in [`paper/`](./paper).
 
 The implementation in this repository continues to evolve beyond the version
